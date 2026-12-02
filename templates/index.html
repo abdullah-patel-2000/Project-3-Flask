@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>        
+</head>
+<body>                                  
+    <h1>Hi, I'm {{ name }} 👋</h1> 
+    <h1> I am {{ age }} years old   </h1>       
+    <p>I love food and coding!</p>      
+
+    <h6>My favourite foods</h6>         
+    <ul>                                
+        <li>Pizza 🍕</li>               
+        <li>Burger 🍔</li>
+        <li>Biryani 🍛</li>
+        <li>fries 🍛</li>
+    </ul>     
+    <ol> 
+        {% for each in myc %}
+         <li>   {{ each }}  </li>
+        {% endfor %}
+
+    </ol>
+
+
+</body>
+</html>
